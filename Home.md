@@ -1,5 +1,5 @@
 # Speedster
-SpeedTracker tracks your speed using your phone's accelerometer and determines how lawful of a driver you are based on your speed. It will also tell you how much time you saved or lost by not driving at the speed limit. 
+Speedster tracks your speed using your phone's accelerometer and determines how lawful of a driver you are based on your speed. It will also tell you how much time you saved or lost by not driving at the speed limit. 
 ​
 ## Audience
 Anyone who drives or uses a ride sharing service can see how fast they are going and see how much time they saved by (probably) going faster than the speed limit. Users can make better decisions about speeding and risking a ticket by looking at the time advantage. The app is meant to give users a better sense of the consequences of speeding and hopefully discourage it. 
